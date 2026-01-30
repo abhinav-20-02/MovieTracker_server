@@ -1,0 +1,11 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "rating": 5,
+      "status": "watched"
+    }
+  ]
+}
